@@ -2,6 +2,12 @@
 
 What Apple and Google changed on the rule pages Okkok reads, in our words. The stores' own text is never reproduced here; each entry links to the page. An entry marked *under review* was seen to change and is waiting for a person to read it.
 
+## 27 November 2026: Google Play, [Minimum Scope: Foreground Location Access and the Location Button](https://support.google.com/googleplay/android-developer/answer/17033915)
+
+Changed; under review. The page's fingerprint no longer matches the last verified text.
+
+*under review. Rules resting on this page: google.location-scope-declaration.*
+
 ## 18 November 2026: Google Play, [Wear OS Policies and Guidelines](https://transparency.google/our-policies/product-terms/wear-os)
 
 Changed; under review. The page's fingerprint no longer matches the last verified text.
