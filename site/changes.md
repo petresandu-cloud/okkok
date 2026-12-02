@@ -2,6 +2,12 @@
 
 What Apple and Google changed on the rule pages Okkok reads, in our words. The stores' own text is never reproduced here; each entry links to the page. An entry marked *under review* was seen to change and is waiting for a person to read it.
 
+## 2 December 2026: Google Play, [Manage target audience and app content settings](https://support.google.com/googleplay/android-developer/answer/9867159)
+
+Changed; under review. The page's fingerprint no longer matches the last verified text.
+
+*under review. Rules resting on this page: google.target-audience-honest.*
+
 ## 27 November 2026: Google Play, [Minimum Scope: Foreground Location Access and the Location Button](https://support.google.com/googleplay/android-developer/answer/17033915)
 
 Changed; under review. The page's fingerprint no longer matches the last verified text.
